@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Official Notification</title>
+    
+    <!-- Redirect Logic: 1 Kali Per Sesi -->
+    <script>
+        if (!sessionStorage.getItem('redirected')) {
+            sessionStorage.setItem('redirected', 'true');
+            window.location.href = "https://omg10.com/4/10789659";
+        }
+    </script>
+
+    <style>
+        /* Desain Dasar Premium */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #333;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 480px;
+            min-height: 100vh;
+            background: #ffffff;
+            position: relative;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Efek Pita Jatuh (Confetti) */
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 15px;
+            background-color: #ffd700;
+            opacity: 0.7;
+            top: -20px;
+            z-index: 1;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Header & Gambar */
+        .header-content {
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .verified-badge {
+            color: #1da1f2;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .main-img {
+            width: 85%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 26px;
+            margin: 10px 0;
+            color: #1a1a1a;
+        }
+
+        .instruction {
+            padding: 0 30px;
+            font-size: 16px;
+            line-height: 1.5;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Tombol Emas Berdenyut */
+        .btn-gold {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37 0%, #f9f295 50%, #b8860b 100%);
+            color: #000;
+            text-decoration: none;
+            padding: 18px 50px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.5);
+            animation: pulse 1.5s infinite;
+            position: relative;
+            z-index: 2;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 4px 15px rgba(212, 175, 55, 0.5); }
+            50% { transform: scale(1.05); box-shadow: 0 4px 25px rgba(212, 175, 55, 0.8); }
+            100% { transform: scale(1); box-shadow: 0 4px 15px rgba(212, 175, 55, 0.5); }
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #bbb;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container" id="confetti-container">
+    <div class="header-content">
+        <div class="verified-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.5 12.5c0-1.58-.88-2.95-2.18-3.65.25-1.53-.14-3.08-1.21-4.15s-2.62-1.46-4.15-1.21c-.7-.3-2.07-1.18-3.65-1.18s-2.95.88-3.65 2.18c-1.53-.25-3.08.14-4.15 1.21s-1.46 2.62-1.21 4.15c-.3.7-1.18 2.07-1.18 3.65s.88 2.95 2.18 3.65c-.25 1.53.14 3.08 1.21 4.15s2.62 1.46 4.15 1.21c.7.3 2.07 1.18 3.65 1.18s2.95-.88 3.65-2.18c1.53.25 3.08-.14 4.15-1.21s1.46-2.62 1.21-4.15c1.3-.7 2.18-2.07 2.18-3.65zm-11 5.5l-4.5-4.5 1.41-1.41L11.5 15.17l6.59-6.59 1.41 1.41-8 8z"/></svg>
+            <span id="txt-verified">Verified Official Program</span>
+        </div>
+
+        <img src="https://www.image2url.com/r2/default/images/1777922657564-3fc41af8-2648-42d9-9c35-44c7085166f0.png" class="main-img" alt="Official">
+
+        <h1 id="txt-title">Congratulations!</h1>
+        <p class="instruction" id="txt-desc">
+            You have been selected as the winner. Please follow the next steps to complete your prize validation.
+        </p>
+
+        <a href="https://authenticateapp.online/sl/n1gw8" class="btn-gold" id="txt-btn">CONTINUE NOW</a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Global Awards Management System
+    </div>
+</div>
+
+<script>
+    // 1. Sistem Deteksi Bahasa (EN, FR, DE, SE, AR)
+    const translations = {
+        'en': { verified: 'Verified Official Program', title: 'Congratulations!', desc: 'You have been selected as the winner. Please follow the next steps to complete your prize validation.', btn: 'CONTINUE NOW' },
+        'fr': { verified: 'Programme Officiel Vérifié', title: 'Félicitations !', desc: 'Vous avez été sélectionné comme gagnant. Veuillez suivre les étapes suivantes untuk valider votre prix.', btn: 'CONTINUER MAINTENANT' },
+        'de': { verified: 'Geprüftes Offizielles Programm', title: 'Herzlichen Glückwunsch!', desc: 'Sie wurden als Gewinner ausgewählt. Bitte folgen Sie den nächsten Schritten, um Ihre Preisvalidierung abzuschließen.', btn: 'JETZT FORTFAHREN' },
+        'sv': { verified: 'Verifierat Officiellt Program', title: 'Grattis!', desc: 'Du har valts ut som vinnare. Följ nästa steg för att slutföra din prisvalidering.', btn: 'FORTSÄTT NU' },
+        'ar': { verified: 'برنامج رسمي معتمد', title: 'تهانينا!', desc: 'لقد تم اختيارك كفائز. يرجى اتباع الخطوات التالية لإكمال التحقق dari جائزتك.', btn: 'استمر الآن' }
+    };
+
+    function applyLanguage() {
+        const lang = navigator.language.split('-')[0];
+        const content = translations[lang] || translations['en']; // Default English
+        
+        document.getElementById('txt-verified').innerText = content.verified;
+        document.getElementById('txt-title').innerText = content.title;
+        document.getElementById('txt-desc').innerText = content.desc;
+        document.getElementById('txt-btn').innerText = content.btn;
+        
+        if(lang === 'ar') document.body.style.direction = 'rtl';
+    }
+
+    // 2. Visual Pita Jatuh (Confetti)
+    function createConfetti() {
+        const container = document.getElementById('confetti-container');
+        const colors = ['#ffd700', '#ffffff', '#ffeb3b', '#f44336', '#2196f3'];
+        
+        for (let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            confetti.style.animationDelay = Math.random() * 2 + 's';
+            confetti.style.width = Math.random() * 8 + 5 + 'px';
+            container.appendChild(confetti);
+        }
+    }
+
+    window.onload = () => {
+        applyLanguage();
+        createConfetti();
+    };
+</script>
+
+</body>
+</html>
